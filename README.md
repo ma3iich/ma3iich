@@ -84,6 +84,16 @@ Magasins de **vêtements** pour FiveM, open source : chaque vêtement acheté ar
 
 <br clear="left">
 
+<a href="https://www.youtube.com/watch?v=4c58drVaZRw"><img src="cartes/fr/pure-vehicles.jpg" align="left" width="46%" alt="Vidéo de Pure Vehicles"></a>
+
+### Pure Vehicles
+
+Pack de **99 véhicules** lore friendly pour FiveM, gratuit : un dossier à glisser, une ligne dans `server.cfg`. Standalone, QBCore, Qbox ou ESX.
+
+<a href="https://github.com/ma3iich/pure_vehicles"><img src="https://img.shields.io/badge/GitHub-FFFFFF?style=for-the-badge&logo=github&logoColor=black" alt="GitHub"></a> <a href="https://www.youtube.com/watch?v=4c58drVaZRw"><img src="https://img.shields.io/badge/Vid%C3%A9o-262626?style=for-the-badge&logo=youtube&logoColor=FF0000" alt="Vidéo"></a>
+
+<br clear="left">
+
 <a href="https://catcup.fr"><img src="cartes/fr/catcup.jpg" align="left" width="46%" alt="CatCup, éditeur vidéo en ligne"></a>
 
 ### CatCup
@@ -200,6 +210,16 @@ Open-source **clothing shops** for FiveM: every piece you buy lands in your inve
 Open-source **character creator** for FiveM, with a barber, a tattoo parlor and a plastic surgeon in a clean, light menu. Drop-in replacement for illenium-appearance and qb-clothing. Standalone, QBCore, Qbox or ESX.
 
 <a href="https://github.com/ma3iich/pure_appearance"><img src="https://img.shields.io/badge/GitHub-FFFFFF?style=for-the-badge&logo=github&logoColor=black" alt="GitHub"></a> <a href="https://www.youtube.com/watch?v=iadg709uEHc"><img src="https://img.shields.io/badge/Video-262626?style=for-the-badge&logo=youtube&logoColor=FF0000" alt="Video"></a>
+
+<br clear="left">
+
+<a href="https://www.youtube.com/watch?v=4c58drVaZRw"><img src="cartes/en/pure-vehicles.jpg" align="left" width="46%" alt="Pure Vehicles video"></a>
+
+### Pure Vehicles
+
+Free pack of **99 lore-friendly vehicles** for FiveM: one folder to drop in, one line in `server.cfg`. Standalone, QBCore, Qbox or ESX.
+
+<a href="https://github.com/ma3iich/pure_vehicles"><img src="https://img.shields.io/badge/GitHub-FFFFFF?style=for-the-badge&logo=github&logoColor=black" alt="GitHub"></a> <a href="https://www.youtube.com/watch?v=4c58drVaZRw"><img src="https://img.shields.io/badge/Video-262626?style=for-the-badge&logo=youtube&logoColor=FF0000" alt="Video"></a>
 
 <br clear="left">
 
